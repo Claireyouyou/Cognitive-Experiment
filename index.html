@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LumiNous Participant Information</title>
+<style>
+  :root{--bg:#f7f8fa;--card:#fff;--text:#1d2330;--muted:#5d6678;--accent:#3b5bdb;--line:#e3e6ec;--soft:#eef2ff}
+  @media (prefers-color-scheme:dark){:root{--bg:#12141a;--card:#1b1e27;--text:#e8eaf0;--muted:#9aa3b5;--accent:#8ea2ff;--line:#2a2f3b;--soft:#222842}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  main{max-width:820px;margin:0 auto;padding:32px 16px 64px}
+  header{padding:24px 0 8px}
+  h1{font-size:2rem;margin:0 0 6px}
+  .sub{color:var(--muted);margin:0}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:20px 0}
+  h2{font-size:1.25rem;margin:0 0 10px}
+  h3{font-size:1.05rem;margin:22px 0 6px}
+  ul,ol{padding-left:1.3em;margin:8px 0}
+  li{margin:4px 0}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .chip{background:var(--soft);color:var(--accent);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.92rem}
+  .task{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}
+  .task:first-of-type{border-top:0;margin-top:8px;padding-top:0}
+  .video{position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;margin:10px 0;background:#000}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  a{color:var(--accent)}
+  .note{background:var(--soft);border-radius:10px;padding:12px 16px;margin:12px 0}
+  footer{color:var(--muted);font-size:.9rem;text-align:center;margin-top:32px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>LumiNous Study</h1>
+    <p class="sub">Participant information · Thank you for taking part!</p>
+    <div class="chips">
+      <span class="chip">⏱ About 2 hours</span>
+      <span class="chip">🧠 3 short cognitive tasks</span>
+      <span class="chip">🎧 Earphone-based sensing</span>
+    </div>
+  </header>
+
+  <section>
+    <h2>What is this research about?</h2>
+    <p>When we concentrate hard, our body responds: the nervous system narrows the tiny blood vessels near the skin, which changes the pulse signal that can be measured with light (<em>photoplethysmography</em>, PPG). The same kind of sensor is already built into some consumer earbuds.</p>
+    <p>Our project, <strong>LumiNous</strong>, explores whether <strong>earphone-worn PPG sensors</strong> can estimate a person's <strong>mental effort (cognitive load)</strong> in everyday life, without needing any extra device. To build and test this, we need to record signals while people perform tasks that are known to demand different amounts of mental effort.</p>
+  </section>
+
+  <section>
+    <h2>What will you be asked to do?</h2>
+    <ol>
+      <li>Wear the sensing earphones (and any additional reference sensors we provide) while seated comfortably.</li>
+      <li>Complete <strong>three computer-based tasks</strong> described below, each at several difficulty levels.</li>
+      <li>Answer a few short questions about how demanding you found each task.</li>
+    </ol>
+    <p>The whole session takes about <strong>2 hours</strong>, including set-up and breaks.</p>
+    <div class="note"><strong>Tip:</strong> Please watch the three short demo videos below <em>before</em> your session, so you already know how each task works.</div>
+  </section>
+
+  <section>
+    <h2>The three tasks</h2>
+
+    <div class="task">
+      <h3>Task 1 · N-back</h3>
+      <p>You see a sequence of items one by one. For each item, indicate whether it is the same as the one shown <em>N</em> steps earlier. Higher N means a heavier memory load.</p>
+      <div class="video"><iframe referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" src="https://www.youtube.com/embed/jgl7nE8Kp1Q" title="Task 1: N-back" allowfullscreen loading="lazy"></iframe></div>
+      <a href="https://youtu.be/jgl7nE8Kp1Q" target="_blank" rel="noopener">Open on YouTube ↗</a>
+    </div>
+
+    <div class="task">
+      <h3>Task 2 · Task Switching</h3>
+      <p>You switch between two different rules (for example, judging a number's parity vs. its size) depending on a cue. Quickly adapting to the changing rule requires mental flexibility.</p>
+      <div class="video"><iframe referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" src="https://www.youtube.com/embed/LICuZDL8xM8" title="Task 2: Task Switching" allowfullscreen loading="lazy"></iframe></div>
+      <a href="https://youtu.be/LICuZDL8xM8" target="_blank" rel="noopener">Open on YouTube ↗</a>
+    </div>
+
+    <div class="task">
+      <h3>Task 3 · Stroop</h3>
+      <p>You see colour words printed in different ink colours. Respond to the <em>ink colour</em> and ignore what the word says, which requires suppressing an automatic reading response.</p>
+      <div class="video"><iframe referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" src="https://www.youtube.com/embed/SNVEza4-Msw" title="Task 3: Stroop" allowfullscreen loading="lazy"></iframe></div>
+      <a href="https://youtu.be/SNVEza4-Msw" target="_blank" rel="noopener">Open on YouTube ↗</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>How you can help us get good data</h2>
+    <ul>
+      <li>Sit still and relaxed; keep your head and hands as steady as you can during tasks.</li>
+      <li>Respond as <strong>quickly and accurately</strong> as you can; you are not being judged, mistakes are normal.</li>
+      <li>Avoid caffeine, nicotine and intense exercise for a few hours before the session.</li>
+      <li>Get a normal night's sleep beforehand.</li>
+      <li>Tell us if the earphones feel uncomfortable or if you need a break at any time.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Your data &amp; your rights</h2>
+    <ul>
+      <li><strong>Voluntary:</strong> you may pause or withdraw at any time, without giving a reason.</li>
+      <li><strong>What we record:</strong> physiological signals from the sensors, your task responses and your questionnaire answers.</li>
+      <li><strong>Privacy:</strong> data are stored under an anonymous participant ID and used for research purposes only.</li>
+      <li>The sensors are non-invasive and use only light and contact on the ear; no risks beyond those of everyday computer use are expected.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Questions?</h2>
+    <p>Please contact the research team: <a href="mailto:you.zuo.1@student.unimelb.edu.au">you.zuo.1@student.unimelb.edu.au</a></p>
+  </section>
+
+  <footer>LumiNous research project · The University of Melbourne</footer>
+</main>
+</body>
+</html>
